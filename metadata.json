@@ -1,0 +1,6 @@
+{
+  "name": "PAU Knowledgebase Assistant",
+  "description": "Integration gateway for Pan-Atlantic University self-hosted Open WebUI policy assistant on Microsoft Teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
